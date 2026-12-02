@@ -2,7 +2,7 @@
 
 Quiet yellow paper, Helvetica Neue and hairlines.
 
-Laurel is a small design system and a [Claude skill](https://docs.claude.com/en/docs/claude-code/skills). It comes from the interface of cubby, a studio for making video essays. Use it to make any new app look calm, papery and finished from the first screen. It is named after the designer Laurel Schwulst, whose website the sidebar is modelled on.
+Laurel is a small design system and [Claude skill](https://docs.claude.com/en/docs/claude-code/skills) for making apps feel clean, warm and considered. Soft colours, tidy typography, simple icons and just enough personality. It grew out of cubby, a studio for making video essays, and is named after Laurel Schwulst, whose website inspired the sidebar.
 
 ![Laurel components on #FFFFF1 paper](preview.png)
 
