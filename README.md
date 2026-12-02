@@ -18,12 +18,16 @@ Laurel is a small design system and [Claude skill](https://docs.claude.com/en/do
 
 Install the skill, then ask Claude for "a Laurel app", or "use Laurel" when you start something new.
 
-**Claude Code**
+**Claude Code:** run this inside Claude Code:
+
+```
+/plugin install laurel --marketplace reneezhang99/laurel
+```
+
+Or, for any agent that reads skills:
 
 ```sh
-git clone https://github.com/reneezhang99/laurel.git
-mkdir -p ~/.claude/skills
-cp -r laurel/laurel ~/.claude/skills/laurel
+npx skills add reneezhang99/laurel
 ```
 
 **Claude apps:** download [`laurel-skill.zip`](https://github.com/reneezhang99/laurel/releases/latest/download/laurel-skill.zip) and upload it under Settings → Capabilities → Skills.

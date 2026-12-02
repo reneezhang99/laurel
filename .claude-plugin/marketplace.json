@@ -1,0 +1,17 @@
+{
+  "name": "laurel",
+  "owner": { "name": "Renee Zhang", "url": "https://github.com/reneezhang99" },
+  "metadata": {
+    "description": "Laurel: a small design system and Claude skill for making apps feel clean, warm and considered.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "laurel",
+      "description": "Laurel is a small design system and Claude skill for making apps feel clean, warm and considered. Soft colours, tidy typography, simple icons and just enough personality.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./laurel"]
+    }
+  ]
+}
