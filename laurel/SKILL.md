@@ -1,11 +1,11 @@
 ---
 name: laurel
-description: Build interfaces in the Laurel style. It has soft #FFFFF1 paper backgrounds, Helvetica Neue at one weight, four warm olive greys, hairlines instead of boxes, and Phosphor icons. Use it when someone asks for Laurel or "the Laurel look", or wants a quiet, papery, minimal interface for a new app, site, tool or page.
+description: Build interfaces in the Laurel style. It has soft #FFFFF1 paper backgrounds, the system font at one weight, four warm olive greys, hairlines instead of boxes, and Phosphor icons. Use it when someone asks for Laurel or "the Laurel look", or wants a quiet, papery, minimal interface for a new app, site, tool or page.
 ---
 
 # Laurel
 
-Laurel is a quiet interface style: pale yellow paper, Helvetica Neue at weight 400, warm greys and hairlines. It comes from cubby, a video-essay studio. Its sidebar is modelled on laurelschwulst.com.
+Laurel is a quiet interface style: pale yellow paper, the system font (San Francisco on Mac) at weight 400, warm greys and hairlines. It comes from cubby, a video-essay studio. Its sidebar is modelled on laurelschwulst.com.
 
 ## Files in this skill
 
@@ -31,7 +31,7 @@ Before building anything, read `guide.md` once. Read `components.md` when you us
 
 ## Rules that make it Laurel
 
-- **One typeface, one weight.** Use Helvetica Neue (`--font-sans`) at 400 everywhere. Make hierarchy with size and colour only. Never use bold, italics, uppercase labels or serifs. The one exception is a window that imitates a real macOS app, which uses the system font at 600 for its title.
+- **One typeface, one weight.** Use the system font stack (`--font-sans`, San Francisco first, then Helvetica Neue) at 400 everywhere, with no letter-spacing. Make hierarchy with size and colour only. Never use bold, italics, uppercase labels or serifs. The one exception is a window that imitates a real macOS app, which uses the system font at 600 for its title.
 - **The background is `--paper` (#FFFFF1).** `--lemon` (#FEFEBA) is the stronger yellow. Use it for at most one special surface, such as a gate page or a highlighted sidebar. Pure white is only for inputs and chips.
 - **Text runs through four greys:** `--ink`, then `--ink-2`, then `--muted`, then `--faint`. Inactive things sit in `--faint` and come up to `--ink` on hover or when current. `--muted` and `--faint` fail body-text contrast, so use them only for small metadata and inactive items.
 - **Use lines, not boxes.** Group things with space first, then with one hairline (`--line`, `--line-2`). Draw outlines as inset box-shadows. Don't add cards around everything.

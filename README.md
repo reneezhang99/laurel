@@ -1,6 +1,6 @@
 # Laurel
 
-Quiet yellow paper, Helvetica Neue and hairlines.
+Quiet yellow paper, the system font and hairlines.
 
 Laurel is a small design system and [Claude skill](https://docs.claude.com/en/docs/claude-code/skills) for making apps feel clean, warm and considered. Soft colours, tidy typography, simple icons and just enough personality. It grew out of cubby, a studio for making video essays, and is named after Laurel Schwulst, whose website inspired the sidebar.
 
@@ -9,7 +9,7 @@ Laurel is a small design system and [Claude skill](https://docs.claude.com/en/do
 ## What it looks like
 
 - **Paper:** a soft, barely-yellow `#FFFFF1` background, with a stronger `#FEFEBA` saved for one special surface.
-- **One typeface, one weight:** Helvetica Neue at 400 everywhere. Hierarchy comes from size and four warm olive greys (`#373727`, `#565646`, `#8C8C7E`, `#B9B9AA`).
+- **One typeface, one weight:** the system font (San Francisco on Mac, as on laurelschwulst.com) at 400 everywhere. Hierarchy comes from size and four warm olive greys (`#373727`, `#565646`, `#8C8C7E`, `#B9B9AA`).
 - **Lines, not boxes:** space first, then a single hairline.
 - **Phosphor icons** in the regular weight. Every icon is a control.
 - **Fast, soft motion:** popovers open in 0.16s and layouts settle in 0.3s.
@@ -62,7 +62,7 @@ Then build from the classes (`btn`, `ibtn`, `chip`, `field`, `menu`/`mi`, `toast
 
 ## Notes
 
-- Helvetica Neue ships with macOS and iOS. Elsewhere it falls back to Helvetica, then Arial. No font files are included.
+- The font stack is `-apple-system`, then Helvetica Neue, Helvetica and Arial, the same as laurelschwulst.com. No font files are included.
 - There is only a light theme.
 - The `--muted` and `--faint` greys are deliberately low contrast. Keep them for small metadata and inactive items.
 

@@ -101,7 +101,7 @@ A camera window that deliberately copies macOS Photo Booth: white title bar, col
 **Parts:** `.window.window--mac` (system font, `mac-chrome` body), `.booth__view` (the video, `object-fit: cover`), `.booth__controls` (62px, three columns), `.booth__seg` (layout choices, the current one in `mac-select`), `.booth__shutter` (48px `shutter` disc), `.booth__effects` (96×24 grey button).
 
 **Rules**
-- This is the one place Laurel leaves Helvetica Neue and weight 400: the title is the system font at 600 so it reads as the real app.
+- This is the one place Laurel leaves weight 400: the title is the system font at 600 so it reads as the real app.
 - It keeps its frame while presenting. Never strip it to a bare video.
 - It opens centred at about 56% of the screen width (max 760px, 16:9 video), growing from 18% scale with a slight overshoot: 0.55s `cubic-bezier(0.2, 1.35, 0.4, 1)`. It closes by shrinking back faster (0.24s, no overshoot).
 - No photo strip under the video.

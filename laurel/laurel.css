@@ -12,8 +12,6 @@
 :where(.laurel) input {
 	font-family: var(--font-sans);
 	font-weight: 400;
-	-webkit-font-smoothing: antialiased;
-	-moz-osx-font-smoothing: grayscale;
 }
 :where(.laurel) {
 	color: var(--ink);
@@ -296,7 +294,6 @@
 	flex: 1;
 	font-size: 15px;
 	line-height: 1.35;
-	letter-spacing: -0.005em;
 	padding-top: 5px;
 }
 .chapters {
@@ -309,7 +306,6 @@
 .chapter__name {
 	font-size: 20px;
 	line-height: 1.2;
-	letter-spacing: -0.012em;
 	text-align: left;
 	text-wrap: pretty;
 	color: var(--faint);

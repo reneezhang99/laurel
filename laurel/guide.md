@@ -1,11 +1,11 @@
 # Laurel
 
-Quiet yellow paper, Helvetica Neue and hairlines. Laurel is the look of cubby, Renee's video-essay studio, written down so any new app can start with it. It is named after the designer Laurel Schwulst, whose site the sidebar is modelled on.
+Quiet yellow paper, the system font and hairlines. Laurel is the look of cubby, Renee's video-essay studio, written down so any new app can start with it. It is named after the designer Laurel Schwulst, whose site the sidebar is modelled on.
 
 ## Principles
 
 1. **Quiet by default.** Chrome sits back in `faint` and `muted` and comes forward to `ink` only when it is current or hovered. If nothing is happening, almost nothing should be visible.
-2. **One typeface, one weight.** Helvetica Neue at 400 for everything: titles, buttons, labels. Hierarchy comes from size and colour, never from bold, italics or capitals. No serifs in the interface.
+2. **One typeface, one weight.** The system font at 400 for everything: titles, buttons, labels. Hierarchy comes from size and colour, never from bold, italics or capitals. No serifs in the interface.
 3. **Paper, not glass.** Grounds are warm and slightly yellow (`paper`, `lemon`, `surface`). Pure white is reserved for things you type into.
 4. **Lines instead of boxes.** Group things with spacing and, when you must, one hairline (`line`, `line-2`). Borders are inset shadows, so they never move layout.
 5. **No decoration.** No symbols, asterisks, emoji, taglines or badges. The only branding is the product's name, once, at the top.
@@ -29,20 +29,20 @@ Colour in content (sticky notes `note-*`, folders `folder-*`) is bright and flat
 
 ## Type
 
-Family `sans`: `'Helvetica Neue', Helvetica, Arial, sans-serif`, weight 400 only. It is a system font on Mac and iOS, so there are no files to load. On Windows it falls back to Arial.
+Family `sans`: `-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif`, weight 400 only. This is the same stack laurelschwulst.com uses. On Mac and iOS it shows San Francisco, with Helvetica Neue as the fallback. There are no files to load.
 
 | Style | Size / line | Use |
 | --- | --- | --- |
-| `chapter` | 20 / 1.2, -0.012em | Sidebar titles, section heads |
+| `chapter` | 20 / 1.2 | Sidebar titles, section heads |
 | `title` | 15 / 1.35 | Brand word, project name |
-| `body` | 14 / 1.45 | Running text |
+| `body` | 15 / 1.4 | Running text |
 | `menu` | 13.5 | Menu rows, present button |
 | `control` | 13 / 1.4 | Buttons, chips, toasts |
 | `caption` | 12.5 | Quiet buttons, sub-lists |
 | `label` | 11.5 | Menu headings, hints (sentence case) |
 | `meta` | 11 | Times and counts, tabular numbers |
 
-Turn on `-webkit-font-smoothing: antialiased`. Wrap long titles with `text-wrap: pretty`.
+No letter-spacing and no font smoothing: let the system font render as it is. Wrap long titles with `text-wrap: pretty`.
 
 ## Spacing, radius, depth
 

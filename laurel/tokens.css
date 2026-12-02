@@ -39,7 +39,7 @@
 	--mac-select: #2f7cf6;
 	--shutter: #ff1616;
 	/* type */
-	--font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+	--font-sans: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif;
 	--font-system: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
 	--font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
 	/* spacing */
@@ -65,9 +65,9 @@
 }
 
 /* type styles: add the class to any element */
-.t-chapter { font-family: var(--font-sans); font-size: 20px; line-height: 1.2; font-weight: 400; letter-spacing: -0.012em; }
-.t-title { font-family: var(--font-sans); font-size: 15px; line-height: 1.35; font-weight: 400; letter-spacing: -0.005em; }
-.t-body { font-family: var(--font-sans); font-size: 14px; line-height: 1.45; font-weight: 400; }
+.t-chapter { font-family: var(--font-sans); font-size: 20px; line-height: 1.2; font-weight: 400; }
+.t-title { font-family: var(--font-sans); font-size: 15px; line-height: 1.35; font-weight: 400; }
+.t-body { font-family: var(--font-sans); font-size: 15px; line-height: 1.4; font-weight: 400; }
 .t-menu { font-family: var(--font-sans); font-size: 13.5px; line-height: 1.35; font-weight: 400; }
 .t-control { font-family: var(--font-sans); font-size: 13px; line-height: 1.4; font-weight: 400; }
 .t-caption { font-family: var(--font-sans); font-size: 12.5px; line-height: 1.35; font-weight: 400; }
