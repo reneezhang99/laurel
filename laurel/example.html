@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laurel</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="laurel.css">
+<style>
+body { margin: 0; background: var(--paper); }
+main { max-width: 980px; margin: 0 auto; padding: 72px 32px 120px; }
+header { margin-bottom: 64px; }
+h1 { margin: 0; font-size: 96px; line-height: 0.92; font-weight: 400; letter-spacing: -0.03em; }
+header p { margin: 18px 0 0; font-size: 15px; color: var(--ink-2); max-width: 460px; line-height: 1.45; }
+.swatches { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+.sw { width: 112px; font-size: 11.5px; color: var(--ink-2); }
+.sw i { display: block; height: 64px; border-radius: var(--radius-lg); box-shadow: inset 0 0 0 1px var(--line); margin-bottom: 6px; }
+section { display: grid; grid-template-columns: 180px 1fr; gap: 24px; padding: 32px 0; border-top: 1px solid var(--line); }
+section h2 { margin: 0; font-size: 20px; line-height: 1.2; font-weight: 400; letter-spacing: -0.012em; color: var(--ink); }
+.row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; min-width: 0; }
+@media (max-width: 720px) { section { grid-template-columns: 1fr; } h1 { font-size: 72px; } }
+</style></head>
+<body class="laurel"><main>
+<header><h1>Laurel</h1><p>Quiet yellow paper, Helvetica Neue and hairlines. One typeface, one weight, four warm greys.</p>
+<div class="swatches">
+<div class="sw"><i style="background:var(--paper)"></i>paper<br><span style="color:var(--muted)">#fffff1</span></div>
+<div class="sw"><i style="background:var(--lemon)"></i>lemon<br><span style="color:var(--muted)">#fefeba</span></div>
+<div class="sw"><i style="background:var(--surface)"></i>surface<br><span style="color:var(--muted)">#f5f5f0</span></div>
+<div class="sw"><i style="background:var(--panel)"></i>panel<br><span style="color:var(--muted)">#fcfcf9</span></div>
+<div class="sw"><i style="background:var(--ink)"></i>ink<br><span style="color:var(--muted)">#373727</span></div>
+<div class="sw"><i style="background:var(--ink-2)"></i>ink-2<br><span style="color:var(--muted)">#565646</span></div>
+<div class="sw"><i style="background:var(--muted)"></i>muted<br><span style="color:var(--muted)">#8c8c7e</span></div>
+<div class="sw"><i style="background:var(--faint)"></i>faint<br><span style="color:var(--muted)">#b9b9aa</span></div>
+<div class="sw"><i style="background:var(--danger)"></i>danger<br><span style="color:var(--muted)">#9a4a32</span></div>
+<div class="sw"><i style="background:var(--note-yellow)"></i>note-yellow<br><span style="color:var(--muted)">#ffe76c</span></div>
+</div></header>
+<section><h2>Buttons</h2><div class="row">
+
+<button class="btn btn--solid"><svg class="icon" width="15" height="15" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,40H48A24,24,0,0,0,24,64V176a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V64A24,24,0,0,0,208,40Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V64a8,8,0,0,1,8-8H208a8,8,0,0,1,8,8Zm-48,48a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,224Zm-3.56-110.66-48-32A8,8,0,0,0,104,88v64a8,8,0,0,0,12.44,6.66l48-32a8,8,0,0,0,0-13.32ZM120,137.05V103l25.58,17Z"/></svg> Share a window or screen</button>
+<button class="btn btn--ghost">Cancel</button>
+<button class="btn btn--present"><svg class="icon" width="15" height="15" viewBox="0 0 256 256" aria-hidden="true"><path d="M232.4,114.49,88.32,26.35a16,16,0,0,0-16.2-.3A15.86,15.86,0,0,0,64,39.87V216.13A15.94,15.94,0,0,0,80,232a16.07,16.07,0,0,0,8.36-2.35L232.4,141.51a15.81,15.81,0,0,0,0-27ZM80,215.94V40l143.83,88Z"/></svg> Present</button>
+<button class="btn btn--quiet"><svg class="icon" width="14" height="14" viewBox="0 0 256 256" aria-hidden="true"><path d="M200,80v32a8,8,0,0,1-16,0V88H160a8,8,0,0,1,0-16h32A8,8,0,0,1,200,80ZM96,168H72V144a8,8,0,0,0-16,0v32a8,8,0,0,0,8,8H96a8,8,0,0,0,0-16ZM232,56V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56ZM216,200V56H40V200H216Z"/></svg> Save chapter</button>
+<button class="btn btn--quiet is-open"><span style="width:12px;height:12px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line-2)"></span> Background</button>
+
+</div></section>
+<section><h2>Icon buttons</h2><div class="row">
+
+<button class="ibtn" title="Show chapters"><svg class="icon" width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,56H80V200H40ZM216,200H96V56H216V200Z"/></svg></button>
+<button class="ibtn is-active" title="Camera"><svg class="icon" width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path d="M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z"/></svg></button>
+<button class="ibtn" title="Layout"><svg class="icon" width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path d="M200,40H56A16,16,0,0,0,40,56V200a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40ZM56,56h64V200H56ZM200,200H136V56h64V200Z"/></svg></button>
+<button class="ibtn ibtn--sm" title="More"><svg class="icon" width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path d="M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128Zm56-12a12,12,0,1,0,12,12A12,12,0,0,0,196,116ZM60,116a12,12,0,1,0,12,12A12,12,0,0,0,60,116Z"/></svg></button>
+<button class="ibtn ibtn--faint" title="New chapter"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button>
+
+</div></section>
+<section><h2>Chips</h2><div class="row">
+
+<div class="chips">
+<button class="chip">curious</button><button class="chip">inquisitive</button><button class="chip is-strong">quizzical</button><button class="chip">nosy</button><button class="chip">interested</button>
+</div>
+
+</div></section>
+<section><h2>Menu</h2><div class="row">
+
+<div class="menu" role="menu">
+  <button class="mi"><span>Rename</span></button>
+  <button class="mi"><span>Update chapter</span></button>
+  <button class="mi"><span>Reveal selection on click</span><span class="mi__hint">step 1</span></button>
+  <div class="divider"></div>
+  <div class="menu__label">Camera layout</div>
+  <button class="mi is-active"><span><span class="mi__icon"><svg class="icon" width="15" height="15" viewBox="0 0 256 256" aria-hidden="true"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200Z"/></svg></span>Keep current</span></button>
+  <button class="mi"><span><span class="mi__icon"><svg class="icon" width="15" height="15" viewBox="0 0 256 256" aria-hidden="true"><path d="M200,40H56A16,16,0,0,0,40,56V200a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40ZM56,56h64V200H56ZM200,200H136V56h64V200Z"/></svg></span>Split screen</span><span class="mi__hint">3</span></button>
+  <div class="divider"></div>
+  <button class="mi is-danger"><span>Delete chapter</span></button>
+</div>
+
+</div></section>
+<section><h2>Toast</h2><div class="row">
+
+<div class="toast">“chapter 1” now shows this view.</div>
+<div class="toast">Photo added to the canvas.</div>
+
+</div></section>
+<section><h2>Toolbar</h2><div class="row">
+
+<div class="toolbar">
+<button class="ibtn is-active" title="Select  V"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M168,132.69,214.08,115l.33-.13A16,16,0,0,0,213,85.07L52.92,32.8A15.95,15.95,0,0,0,32.8,52.92L85.07,213a15.82,15.82,0,0,0,14.41,11l.78,0a15.84,15.84,0,0,0,14.61-9.59l.13-.33L132.69,168,184,219.31a16,16,0,0,0,22.63,0l12.68-12.68a16,16,0,0,0,0-22.63ZM195.31,208,144,156.69a16,16,0,0,0-26,4.93c0,.11-.09.22-.13.32l-17.65,46L48,48l159.85,52.2-45.95,17.64-.32.13a16,16,0,0,0-4.93,26h0L208,195.31Z"/></svg></button>
+<button class="ibtn" title="Hand  H"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M188,80a27.79,27.79,0,0,0-13.36,3.4,28,28,0,0,0-46.64-11A28,28,0,0,0,80,92v20H68a28,28,0,0,0-28,28v12a88,88,0,0,0,176,0V108A28,28,0,0,0,188,80Zm12,72a72,72,0,0,1-144,0V140a12,12,0,0,1,12-12H80v24a8,8,0,0,0,16,0V92a12,12,0,0,1,24,0v28a8,8,0,0,0,16,0V92a12,12,0,0,1,24,0v28a8,8,0,0,0,16,0V108a12,12,0,0,1,24,0Z"/></svg></button>
+<button class="ibtn" title="Text  T"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,56V88a8,8,0,0,1-16,0V64H136V192h24a8,8,0,0,1,0,16H96a8,8,0,0,1,0-16h24V64H64V88a8,8,0,0,1-16,0V56a8,8,0,0,1,8-8H200A8,8,0,0,1,208,56Z"/></svg></button>
+<span class="toolbar__sep"></span>
+<button class="ibtn" title="Sticky note  N"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M88,96a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H96A8,8,0,0,1,88,96Zm8,40h64a8,8,0,0,0,0-16H96a8,8,0,0,0,0,16Zm32,16H96a8,8,0,0,0,0,16h32a8,8,0,0,0,0-16ZM224,48V156.69A15.86,15.86,0,0,1,219.31,168L168,219.31A15.86,15.86,0,0,1,156.69,224H48a16,16,0,0,1-16-16V48A16,16,0,0,1,48,32H208A16,16,0,0,1,224,48ZM48,208H152V160a8,8,0,0,1,8-8h48V48H48Zm120-40v28.7L196.69,168Z"/></svg></button>
+<button class="ibtn" title="Image"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM48,48H208v77.38l-24.69-24.7a16,16,0,0,0-22.62,0L53.37,208H48ZM208,208H76l96-96,36,36v60ZM96,120A24,24,0,1,0,72,96,24,24,0,0,0,96,120Zm0-32a8,8,0,1,1-8,8A8,8,0,0,1,96,88Z"/></svg></button>
+<button class="ibtn" title="Widget"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></svg></button>
+<span class="toolbar__sep"></span>
+<button class="ibtn" title="Camera"><svg class="icon" width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path d="M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z"/></svg></button>
+</div>
+
+</div></section>
+<section><h2>Sidebar</h2><div class="row">
+
+<nav class="sidebar" style="width:280px;height:360px">
+  <div class="sidebar__head">
+    <span class="sidebar__brand">cubby</span>
+    <button class="ibtn" title="Hide chapters" style="width:28px;height:28px;color:var(--faint)"><svg class="icon" width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,56H80V200H40ZM216,200H96V56H216V200Z"/></svg></button>
+  </div>
+  <div style="font-size:15px;line-height:1.35;margin-top:6px">so you wanna be an influencer <span style="color:var(--muted);display:inline-block;vertical-align:-1px"><svg class="icon" width="11" height="11" viewBox="0 0 256 256" aria-hidden="true"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></span></div>
+  <ol class="chapters">
+    <li class="chapter"><button class="chapter__name">intro</button></li>
+    <li class="chapter is-active"><button class="chapter__name">defining an “influencer”</button>
+      <ol class="sublist">
+        <li class="is-active"><button>chapter 1</button></li>
+        <li><button>chapter 2</button></li>
+        <li><button>chapter 3</button></li>
+      </ol>
+    </li>
+    <li class="chapter"><button class="chapter__name">the money</button></li>
+  </ol>
+</nav>
+
+</div></section>
+<section><h2>Windows</h2><div class="row">
+
+<div class="window" style="width:300px;height:200px">
+  <div class="window__bar"><span class="window__dots"><i></i><i></i><i></i></span><span class="window__title">research</span></div>
+  <div class="window__body" style="display:flex;gap:18px;padding:18px">
+    <div style="display:grid;justify-items:center;gap:4px;font-size:12px;color:var(--ink-2)"><span style="color:var(--folder-blue)"><svg class="icon" width="44" height="44" viewBox="0 0 256 256" aria-hidden="true"><path d="M216,72H131.31L104,44.69A15.86,15.86,0,0,0,92.69,40H40A16,16,0,0,0,24,56V200.62A15.4,15.4,0,0,0,39.38,216H216.89A15.13,15.13,0,0,0,232,200.89V88A16,16,0,0,0,216,72ZM40,56H92.69l16,16H40ZM216,200H40V88H216Z"/></svg></span>1_headshots</div>
+    <div style="display:grid;justify-items:center;gap:4px;font-size:12px;color:var(--ink-2)"><span style="color:var(--folder-yellow)"><svg class="icon" width="44" height="44" viewBox="0 0 256 256" aria-hidden="true"><path d="M216,72H131.31L104,44.69A15.86,15.86,0,0,0,92.69,40H40A16,16,0,0,0,24,56V200.62A15.4,15.4,0,0,0,39.38,216H216.89A15.13,15.13,0,0,0,232,200.89V88A16,16,0,0,0,216,72ZM40,56H92.69l16,16H40ZM216,200H40V88H216Z"/></svg></span>2_filmmaking</div>
+  </div>
+</div>
+<div class="window" style="width:220px;height:200px;background:var(--note-yellow);border-radius:4px">
+  <div class="window__bar" style="background:rgba(0,0,0,0.04);border:0"><span class="window__dots"><i></i><i></i><i></i></span><span class="window__title" style="color:rgba(30,30,20,0.55)">notes</span></div>
+  <div class="window__body" style="background:transparent;padding:12px 14px;font-size:14px;line-height:1.45">say the hook before the music cut</div>
+</div>
+
+</div></section>
+<section><h2>Photo Booth</h2><div class="row">
+
+<div class="window window--mac" style="width:520px;height:360px">
+  <div class="window__bar"><span class="window__dots"><i></i><i></i><i></i></span><span class="window__title">Photo Booth</span></div>
+  <div class="booth__view"></div>
+  <div class="booth__controls">
+    <div class="booth__seg">
+      <button class="is-active" title="Small window"><svg class="icon" width="17" height="17" viewBox="0 0 256 256" aria-hidden="true"><path d="M216,48H40A16,16,0,0,0,24,64V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V64A16,16,0,0,0,216,48ZM40,64H216v56H136a8,8,0,0,0-8,8v64H40ZM216,192H144V136h72v56Z"/></svg></button>
+      <button title="Split screen"><svg class="icon" width="17" height="17" viewBox="0 0 256 256" aria-hidden="true"><path d="M200,40H56A16,16,0,0,0,40,56V200a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40ZM56,56h64V200H56ZM200,200H136V56h64V200Z"/></svg></button>
+      <button title="Talking head"><svg class="icon" width="17" height="17" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM96,120a32,32,0,1,1,32,32A32,32,0,0,1,96,120ZM68.67,208A64.36,64.36,0,0,1,87.8,182.2a64,64,0,0,1,80.4,0A64.36,64.36,0,0,1,187.33,208ZM208,208h-3.67a79.9,79.9,0,0,0-46.68-50.29,48,48,0,1,0-59.3,0A79.9,79.9,0,0,0,51.67,208H48V48H208V208Z"/></svg></button>
+      <button title="Camera and screen"><svg class="icon" width="17" height="17" viewBox="0 0 256 256" aria-hidden="true"><path d="M104,32H64A16,16,0,0,0,48,48V208a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V48A16,16,0,0,0,104,32Zm0,176H64V48h40ZM192,32H152a16,16,0,0,0-16,16V208a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V48A16,16,0,0,0,192,32Zm0,176H152V48h40Z"/></svg></button>
+    </div>
+    <button class="booth__shutter" title="Take a photo"><svg class="icon" width="22" height="22" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM128,88a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,88Zm0,72a28,28,0,1,1,28-28A28,28,0,0,1,128,160Z"/></svg></button>
+    <button class="booth__effects">Effects</button>
+  </div>
+</div>
+
+</div></section>
+</main></body></html>

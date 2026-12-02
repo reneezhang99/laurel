@@ -1,0 +1,77 @@
+/* Laurel tokens. Generated from tokens.json. */
+:root {
+	/* colour */
+	--paper: #fffff1;
+	--lemon: #fefeba;
+	--surface: #f5f5f0;
+	--panel: #fcfcf9;
+	--panel-glass: rgba(252, 252, 249, 0.86);
+	--white: #ffffff;
+	--ink: #373727;
+	--ink-hover: #2a2a1c;
+	--ink-2: #565646;
+	--muted: #8c8c7e;
+	--faint: #b9b9aa;
+	--line: rgba(55, 55, 39, 0.09);
+	--line-2: rgba(55, 55, 39, 0.14);
+	--hover: rgba(55, 55, 39, 0.055);
+	--active: rgba(55, 55, 39, 0.09);
+	--danger: #9a4a32;
+	--moss: #5e6b4e;
+	--note-yellow: #ffe76c;
+	--note-green: #abf29b;
+	--note-blue: #b5cbf6;
+	--note-coral: #f29b92;
+	--note-sky: #8fd9e8;
+	--note-pink: #f5c6ec;
+	--folder-blue: #5aaeeb;
+	--folder-yellow: #f5c543;
+	--folder-green: #6cc977;
+	--folder-pink: #f29bb8;
+	--folder-purple: #a68af0;
+	--folder-red: #f07167;
+	--folder-grey: #a9a9a0;
+	--folder-ink: #45453a;
+	--mac-close: #ee6a5f;
+	--mac-minimize: #f5c04f;
+	--mac-zoom: #62c655;
+	--mac-chrome: #e4e4e0;
+	--mac-select: #2f7cf6;
+	--shutter: #ff1616;
+	/* type */
+	--font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+	--font-system: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+	--font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+	/* spacing */
+	--space-2: 2px;
+	--space-6: 6px;
+	--space-8: 8px;
+	--space-10: 10px;
+	--space-14: 14px;
+	--space-16: 16px;
+	--space-24: 24px;
+	--space-32: 32px;
+	/* radius */
+	--radius-xs: 6px;
+	--radius-sm: 7px;
+	--radius-md: 9px;
+	--radius-lg: 12px;
+	--radius-xl: 14px;
+	--radius-pill: 999px;
+	/* depth */
+	--shadow: 0 0 0 1px rgba(55, 55, 39, 0.07), 0 1px 2px rgba(55, 55, 39, 0.04), 0 10px 30px -12px rgba(55, 55, 39, 0.18);
+	--shadow-lg: 0 0 0 1px rgba(55, 55, 39, 0.07), 0 2px 4px rgba(55, 55, 39, 0.04), 0 24px 60px -20px rgba(55, 55, 39, 0.32);
+	--shadow-window: 0 0 0 1px rgba(55, 55, 39, 0.1), 0 30px 80px -24px rgba(40, 40, 28, 0.45), 0 4px 12px -4px rgba(40, 40, 28, 0.12);
+}
+
+/* type styles: add the class to any element */
+.t-chapter { font-family: var(--font-sans); font-size: 20px; line-height: 1.2; font-weight: 400; letter-spacing: -0.012em; }
+.t-title { font-family: var(--font-sans); font-size: 15px; line-height: 1.35; font-weight: 400; letter-spacing: -0.005em; }
+.t-body { font-family: var(--font-sans); font-size: 14px; line-height: 1.45; font-weight: 400; }
+.t-menu { font-family: var(--font-sans); font-size: 13.5px; line-height: 1.35; font-weight: 400; }
+.t-control { font-family: var(--font-sans); font-size: 13px; line-height: 1.4; font-weight: 400; }
+.t-caption { font-family: var(--font-sans); font-size: 12.5px; line-height: 1.35; font-weight: 400; }
+.t-label { font-family: var(--font-sans); font-size: 11.5px; line-height: 1.3; font-weight: 400; }
+.t-meta { font-family: var(--font-sans); font-size: 11px; line-height: 1.3; font-weight: 400; }
+.t-window-title { font-family: var(--font-system); font-size: 15px; line-height: 1.2; font-weight: 600; }
+.t-window-control { font-family: var(--font-system); font-size: 13px; line-height: 1.2; font-weight: 400; }

@@ -1,0 +1,67 @@
+# Laurel
+
+Quiet yellow paper, Helvetica Neue and hairlines.
+
+Laurel is a small design system and a [Claude skill](https://docs.claude.com/en/docs/claude-code/skills). It comes from the interface of cubby, a studio for making video essays. Use it to make any new app look calm, papery and finished from the first screen. It is named after the designer Laurel Schwulst, whose website the sidebar is modelled on.
+
+![Laurel components on #FFFFF1 paper](preview.png)
+
+## What it looks like
+
+- **Paper:** a soft, barely-yellow `#FFFFF1` background, with a stronger `#FEFEBA` saved for one special surface.
+- **One typeface, one weight:** Helvetica Neue at 400 everywhere. Hierarchy comes from size and four warm olive greys (`#373727`, `#565646`, `#8C8C7E`, `#B9B9AA`).
+- **Lines, not boxes:** space first, then a single hairline.
+- **Phosphor icons** in the regular weight. Every icon is a control.
+- **Fast, soft motion:** popovers open in 0.16s and layouts settle in 0.3s.
+
+## Use it with Claude
+
+Install the skill, then ask Claude for "a Laurel app", or "use Laurel" when you start something new.
+
+**Claude Code**
+
+```sh
+git clone https://github.com/reneezhang99/laurel.git
+mkdir -p ~/.claude/skills
+cp -r laurel/laurel ~/.claude/skills/laurel
+```
+
+**Claude apps:** download this repo as a zip, zip just the `laurel/` folder, and upload it under Settings → Capabilities → Skills.
+
+## Use it in your own code
+
+Link the two stylesheets and put `class="laurel"` on your app root:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/reneezhang99/laurel@v1.0.0/laurel/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/reneezhang99/laurel@v1.0.0/laurel/laurel.css">
+
+<body class="laurel" style="background: var(--paper)">
+  <button class="btn btn--solid">Save chapter</button>
+</body>
+```
+
+Then build from the classes (`btn`, `ibtn`, `chip`, `field`, `menu`/`mi`, `toast`, `toolbar`, `sidebar`/`chapters`/`sublist`, `window`, `window--mac`). Copy their markup from [`laurel/example.html`](laurel/example.html).
+
+## What's inside
+
+| File | |
+| --- | --- |
+| [`laurel/SKILL.md`](laurel/SKILL.md) | The skill: how Claude should apply Laurel |
+| [`laurel/guide.md`](laurel/guide.md) | The style guide: principles, colour, type, spacing, motion, icons, voice |
+| [`laurel/components.md`](laurel/components.md) | Each component's parts and rules |
+| [`laurel/tokens.css`](laurel/tokens.css) | CSS variables and `.t-*` type classes |
+| [`laurel/laurel.css`](laurel/laurel.css) | Component classes |
+| [`laurel/tokens.json`](laurel/tokens.json) | Tokens as data, each with a usage note |
+| [`laurel/example.html`](laurel/example.html) | Every component on one page |
+| [`laurel/icons/`](laurel/icons) | 45 Phosphor icons that use `currentColor` |
+
+## Notes
+
+- Helvetica Neue ships with macOS and iOS. Elsewhere it falls back to Helvetica, then Arial. No font files are included.
+- There is only a light theme.
+- The `--muted` and `--faint` greys are deliberately low contrast. Keep them for small metadata and inactive items.
+
+## License
+
+MIT. The icons are from [Phosphor Icons](https://phosphoricons.com) (MIT, © Phosphor Icons).
