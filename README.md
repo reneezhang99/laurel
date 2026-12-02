@@ -26,7 +26,7 @@ mkdir -p ~/.claude/skills
 cp -r laurel/laurel ~/.claude/skills/laurel
 ```
 
-**Claude apps:** download this repo as a zip, zip just the `laurel/` folder, and upload it under Settings → Capabilities → Skills.
+**Claude apps:** download [`laurel-skill.zip`](https://github.com/reneezhang99/laurel/releases/latest/download/laurel-skill.zip) and upload it under Settings → Capabilities → Skills.
 
 ## Use it in your own code
 
